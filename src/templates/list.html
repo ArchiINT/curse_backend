@@ -1,0 +1,12 @@
+<html>
+    <head>
+        <title>Users List</title>
+    </head>
+    <body>
+        <h1>Users:</h1>
+        {% for user in users %}
+            <h3>{{ user.id }}</h3>
+            <p>{{ user.name }}</p>
+        {% endfor %}
+    </body>
+</html>
